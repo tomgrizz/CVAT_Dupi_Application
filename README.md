@@ -168,11 +168,6 @@ In CVAT (for **video tasks**):
 - **PowerShell blocks venv activation**: Use the venv’s `python.exe` directly (see Quickstart). Alternatively, `cmd /k ".\.venv\Scripts\activate.bat"`.
 - \*\*Streamlit deprecation: \*\*\`\`: This app uses `width="stretch"` for `st.dataframe` (Streamlit ≥ 1.49). If warnings appear, ensure you’re running the latest code.
 
----
-
-## 📄 License
-
-Choose a license and add it as `LICENSE` (e.g., MIT/Apache-2.0). If unspecified, the default is “all rights reserved.”
 
 ---
 
